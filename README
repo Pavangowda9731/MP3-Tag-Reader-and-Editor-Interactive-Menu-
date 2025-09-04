@@ -1,0 +1,57 @@
+Author : PAVAN KUMAR AS
+
+Overview :
+
+This is a terminal-based MP3 Tag Reader and Editor written in C. It supports reading and editing ID3v2.3 metadata tags from MP3 files through a user-friendly interactive menu interface. The program provides options to view or modify common tags such as Title, Artist, Album, Year, Composer, and Genre.
+
+Features:
+
+Interactive menu-driven interface for ease of use.
+
+Reads and displays metadata tags from MP3 files.
+
+Edits supported for major tags: Title (TIT2), Artist (TPE1), Album (TALB), Year (TYER), Composer (COMM), and Genre (TCON).
+
+Validates MP3 files and ID3 tag versions before editing.
+
+Safe file update process using temporary file replacement.
+
+Displays progress during editing operations.
+
+Supports only ID3v2.3 version tags.
+
+How to Use: 
+
+Compile the program: -- >> gcc mp3_tagreader.c function.c -o mp3tageditor
+
+
+
+Run the executable without any command-line arguments: -- >> ./mp3tageditor
+
+
+Use the menu that appears to:
+
+View tags of an MP3 file.
+
+Edit tags by selecting the tag type and entering new values.
+
+Exit the program.
+
+Follow on-screen prompts carefully. The program will reject command-line arguments and instruct you to use the interactive menu.
+
+Supported Tags:
+
+Title (TIT2)
+
+Artist (TPE1)
+
+Album (TALB)
+
+Year (TYER)
+
+Composer (COMM)
+
+Genre (TCON)
+
+
+
